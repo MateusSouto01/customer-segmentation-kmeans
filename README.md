@@ -48,7 +48,7 @@ Foram identificados cinco grupos distintos de clientes:
 
 ### Método do Cotovelo
 
-![Método do Cotovelo](images/elbow_method.png)
+![Método do Cotovelo](images/Método%20do%20Cotovelo.png)
 
 ### Clusters Encontrados
 
